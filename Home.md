@@ -29,7 +29,9 @@ Note: capybara-webkit depends on Qt version 5 or above, see: https://github.com/
 Run **bundle-install**.
 
 Run the following commands to set up the test database with data:
+
 **RAILS_ENV=test rake db:drop db:create db:migrate**
+
 **RAILS_ENV=test rake db:fixtures:load FIXTURES_PATH=spec/fixtures**
 
 Important note: Because of the way we have structured our tests, you will need to run these commands and reset the database prior to running the tests each time.
