@@ -45,6 +45,8 @@ Selenium tests run in the browser and let you watch the user interaction with th
 
 To run the tests, first follow the project installation instructions from the readme. Then install the firefox browser.
 
-Once the project is set up, run the following command:
+Once the project is set up, update the project URL in the selenium_tests_when_app_is_running/config.yaml
+
+Then run the following command:
 
 ruby selenium_tests_when_app_is_running/seleniumtestfirefox.rb
