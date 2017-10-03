@@ -50,3 +50,5 @@ Once the project is set up, update the project URL in the selenium_tests_when_ap
 Then run the following command:
 
 ruby selenium_tests_when_app_is_running/seleniumtestfirefox.rb
+
+Test in chrome can't be run, because the chromedriver cannot work with input elements used in this project. It is a defficiency of the chromedriver.
