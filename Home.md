@@ -52,3 +52,5 @@ Then run the following command:
 ruby selenium_tests_when_app_is_running/seleniumtestfirefox.rb
 
 The test in chrome can't be run, because the chromedriver cannot work with input elements used in this project. It is a deficiency of the chromedriver.
+
+The opera driver is not yet supported in selenium.
