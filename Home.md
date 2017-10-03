@@ -45,7 +45,7 @@ Please note: there is a 60 second sleep in one of the tests, to make sure the do
 
 Selenium tests run in the browser and let you watch the user interaction with the tool.
 
-To run the tests, first follow the project installation instructions from the readme. Then install the firefox browser.
+To run the tests, first follow the project installation instructions from the readme. Then install the **firefox** browser.
 
 Once the project is set up, update the project **URL** in the **selenium_tests_when_app_is_running/config.yaml**
 
